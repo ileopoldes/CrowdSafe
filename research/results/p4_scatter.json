@@ -1,0 +1,80 @@
+{
+  "probe": "p4_scatter",
+  "versions": {
+    "jupedsim": "1.4.2",
+    "python": "3.12.3"
+  },
+  "unit": "incapacitated per 1000 people",
+  "sigma_speed_assumed": 0.25,
+  "rho_assumed": 0.5,
+  "rows": [
+    {
+      "median_dose": 0.1,
+      "everyone_identical": 0.0,
+      "threshold_scatter": 7.2,
+      "plus_speed_scatter": 9.0,
+      "plus_correlation": 17.0
+    },
+    {
+      "median_dose": 0.2,
+      "everyone_identical": 0.0,
+      "threshold_scatter": 43.1,
+      "plus_speed_scatter": 48.5,
+      "plus_correlation": 68.7
+    },
+    {
+      "median_dose": 0.3,
+      "everyone_identical": 0.0,
+      "threshold_scatter": 99.7,
+      "plus_speed_scatter": 107.5,
+      "plus_correlation": 133.6
+    },
+    {
+      "median_dose": 0.5,
+      "everyone_identical": 0.0,
+      "threshold_scatter": 230.1,
+      "plus_speed_scatter": 237.4,
+      "plus_correlation": 261.2
+    },
+    {
+      "median_dose": 0.8,
+      "everyone_identical": 0.0,
+      "threshold_scatter": 405.2,
+      "plus_speed_scatter": 408.8,
+      "plus_correlation": 418.1
+    },
+    {
+      "median_dose": 1.2,
+      "everyone_identical": 1000.0,
+      "threshold_scatter": 577.2,
+      "plus_speed_scatter": 573.9,
+      "plus_correlation": 566.2
+    }
+  ],
+  "runs_needed": [
+    {
+      "runs_with_zero_events": 10,
+      "true_probability_could_still_be_up_to_pct": 25.89
+    },
+    {
+      "runs_with_zero_events": 30,
+      "true_probability_could_still_be_up_to_pct": 9.5
+    },
+    {
+      "runs_with_zero_events": 100,
+      "true_probability_could_still_be_up_to_pct": 2.95
+    },
+    {
+      "runs_with_zero_events": 300,
+      "true_probability_could_still_be_up_to_pct": 0.99
+    },
+    {
+      "runs_with_zero_events": 1000,
+      "true_probability_could_still_be_up_to_pct": 0.3
+    },
+    {
+      "runs_with_zero_events": 3000,
+      "true_probability_could_still_be_up_to_pct": 0.1
+    }
+  ]
+}

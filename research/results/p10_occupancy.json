@@ -1,0 +1,81 @@
+{
+  "probe": "p10_occupancy",
+  "versions": {
+    "jupedsim": "1.4.2",
+    "python": "3.12.3"
+  },
+  "inputs_are_invented": true,
+  "days": 4000,
+  "rows": [
+    {
+      "hour": 11,
+      "formula_mean": 210,
+      "simulated_mean": 210,
+      "formula_sd_same_days": 14.5,
+      "simulated_sd_same_days": 14.5,
+      "formula_sd_varying_days": 54,
+      "simulated_sd_varying_days": 55,
+      "one_day_in_twenty_above": 310
+    },
+    {
+      "hour": 13,
+      "formula_mean": 931,
+      "simulated_mean": 930,
+      "formula_sd_same_days": 30.5,
+      "simulated_sd_same_days": 30.0,
+      "formula_sd_varying_days": 235,
+      "simulated_sd_varying_days": 238,
+      "one_day_in_twenty_above": 1368
+    },
+    {
+      "hour": 15,
+      "formula_mean": 689,
+      "simulated_mean": 689,
+      "formula_sd_same_days": 26.3,
+      "simulated_sd_same_days": 26.2,
+      "formula_sd_varying_days": 174,
+      "simulated_sd_varying_days": 176,
+      "one_day_in_twenty_above": 1010
+    },
+    {
+      "hour": 17,
+      "formula_mean": 1086,
+      "simulated_mean": 1086,
+      "formula_sd_same_days": 33.0,
+      "simulated_sd_same_days": 33.3,
+      "formula_sd_varying_days": 274,
+      "simulated_sd_varying_days": 276,
+      "one_day_in_twenty_above": 1590
+    },
+    {
+      "hour": 18.5,
+      "formula_mean": 1489,
+      "simulated_mean": 1490,
+      "formula_sd_same_days": 38.6,
+      "simulated_sd_same_days": 38.1,
+      "formula_sd_varying_days": 374,
+      "simulated_sd_varying_days": 377,
+      "one_day_in_twenty_above": 2178
+    },
+    {
+      "hour": 20,
+      "formula_mean": 768,
+      "simulated_mean": 769,
+      "formula_sd_same_days": 27.7,
+      "simulated_sd_same_days": 28.1,
+      "formula_sd_varying_days": 194,
+      "simulated_sd_varying_days": 195,
+      "one_day_in_twenty_above": 1121
+    }
+  ],
+  "which_moment": {
+    "peak_hour": 18.1,
+    "mean_at_peak": 1535,
+    "mean_at_random_moment": 806,
+    "random_moment_5_to_95_pct": [
+      119,
+      1644
+    ],
+    "peak_hour_95_pct": 2217
+  }
+}

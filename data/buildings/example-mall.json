@@ -1,0 +1,948 @@
+{
+ "clowdsafe": "0.1.0",
+ "rev": 3,
+ "project": {
+  "id": "example-mall",
+  "name": "Example mall",
+  "versions": [
+   {
+    "id": "v1",
+    "name": "As built",
+    "floors": [
+     {
+      "id": "ground",
+      "name": "Ground floor",
+      "height": 5.0,
+      "draw": 1.0,
+      "outline": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        96.0,
+        0.0
+       ],
+       [
+        96.0,
+        48.0
+       ],
+       [
+        0.0,
+        48.0
+       ]
+      ],
+      "rooms": [
+       {
+        "id": "gr0_0",
+        "name": "Supermarket",
+        "kind": "shop",
+        "points": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          28.0,
+          0.0
+         ],
+         [
+          28.0,
+          14.0
+         ],
+         [
+          0.0,
+          14.0
+         ]
+        ],
+        "draw": 1.0,
+        "fixed": null
+       },
+       {
+        "id": "gr0_1",
+        "name": "Pharmacy",
+        "kind": "shop",
+        "points": [
+         [
+          28.0,
+          0.0
+         ],
+         [
+          40.0,
+          0.0
+         ],
+         [
+          40.0,
+          14.0
+         ],
+         [
+          28.0,
+          14.0
+         ]
+        ],
+        "draw": 1.0,
+        "fixed": null
+       },
+       {
+        "id": "gr0_3",
+        "name": "Books",
+        "kind": "shop",
+        "points": [
+         [
+          44.0,
+          0.0
+         ],
+         [
+          56.0,
+          0.0
+         ],
+         [
+          56.0,
+          14.0
+         ],
+         [
+          44.0,
+          14.0
+         ]
+        ],
+        "draw": 1.0,
+        "fixed": null
+       },
+       {
+        "id": "gr0_4",
+        "name": "Shoes",
+        "kind": "shop",
+        "points": [
+         [
+          56.0,
+          0.0
+         ],
+         [
+          70.0,
+          0.0
+         ],
+         [
+          70.0,
+          14.0
+         ],
+         [
+          56.0,
+          14.0
+         ]
+        ],
+        "draw": 1.0,
+        "fixed": null
+       },
+       {
+        "id": "gr0_5",
+        "name": "Phones",
+        "kind": "shop",
+        "points": [
+         [
+          70.0,
+          0.0
+         ],
+         [
+          82.0,
+          0.0
+         ],
+         [
+          82.0,
+          14.0
+         ],
+         [
+          70.0,
+          14.0
+         ]
+        ],
+        "draw": 1.0,
+        "fixed": null
+       },
+       {
+        "id": "gr0_6",
+        "name": "Toys",
+        "kind": "shop",
+        "points": [
+         [
+          82.0,
+          0.0
+         ],
+         [
+          96.0,
+          0.0
+         ],
+         [
+          96.0,
+          14.0
+         ],
+         [
+          82.0,
+          14.0
+         ]
+        ],
+        "draw": 1.0,
+        "fixed": null
+       },
+       {
+        "id": "gr34_0",
+        "name": "Fashion House",
+        "kind": "shop",
+        "points": [
+         [
+          0.0,
+          34.0
+         ],
+         [
+          26.0,
+          34.0
+         ],
+         [
+          26.0,
+          48.0
+         ],
+         [
+          0.0,
+          48.0
+         ]
+        ],
+        "draw": 1.0,
+        "fixed": null
+       },
+       {
+        "id": "gr34_1",
+        "name": "Optician",
+        "kind": "shop",
+        "points": [
+         [
+          26.0,
+          34.0
+         ],
+         [
+          36.0,
+          34.0
+         ],
+         [
+          36.0,
+          48.0
+         ],
+         [
+          26.0,
+          48.0
+         ]
+        ],
+        "draw": 1.0,
+        "fixed": null
+       },
+       {
+        "id": "gr34_2",
+        "name": "Bakery",
+        "kind": "food",
+        "points": [
+         [
+          36.0,
+          34.0
+         ],
+         [
+          46.0,
+          34.0
+         ],
+         [
+          46.0,
+          48.0
+         ],
+         [
+          36.0,
+          48.0
+         ]
+        ],
+        "draw": 2.5,
+        "fixed": null
+       },
+       {
+        "id": "gr34_4",
+        "name": "Gifts",
+        "kind": "shop",
+        "points": [
+         [
+          50.0,
+          34.0
+         ],
+         [
+          62.0,
+          34.0
+         ],
+         [
+          62.0,
+          48.0
+         ],
+         [
+          50.0,
+          48.0
+         ]
+        ],
+        "draw": 1.0,
+        "fixed": null
+       },
+       {
+        "id": "gr34_5",
+        "name": "Café",
+        "kind": "food",
+        "points": [
+         [
+          62.0,
+          34.0
+         ],
+         [
+          78.0,
+          34.0
+         ],
+         [
+          78.0,
+          48.0
+         ],
+         [
+          62.0,
+          48.0
+         ]
+        ],
+        "draw": 2.5,
+        "fixed": null
+       },
+       {
+        "id": "gr34_6",
+        "name": "Storage",
+        "kind": "closed",
+        "points": [
+         [
+          78.0,
+          34.0
+         ],
+         [
+          96.0,
+          34.0
+         ],
+         [
+          96.0,
+          48.0
+         ],
+         [
+          78.0,
+          48.0
+         ]
+        ],
+        "draw": 1.0,
+        "fixed": null
+       }
+      ],
+      "voids": [],
+      "walls": [],
+      "doors": [
+       {
+        "id": "gr0_0d0",
+        "host": "gr0_0",
+        "edge": 2,
+        "t": 0.25,
+        "width": 2.4
+       },
+       {
+        "id": "gr0_0d1",
+        "host": "gr0_0",
+        "edge": 2,
+        "t": 0.75,
+        "width": 2.4
+       },
+       {
+        "id": "gr0_1d0",
+        "host": "gr0_1",
+        "edge": 2,
+        "t": 0.5,
+        "width": 2.0
+       },
+       {
+        "id": "gr0_3d0",
+        "host": "gr0_3",
+        "edge": 2,
+        "t": 0.5,
+        "width": 2.0
+       },
+       {
+        "id": "gr0_4d0",
+        "host": "gr0_4",
+        "edge": 2,
+        "t": 0.5,
+        "width": 2.0
+       },
+       {
+        "id": "gr0_5d0",
+        "host": "gr0_5",
+        "edge": 2,
+        "t": 0.5,
+        "width": 2.0
+       },
+       {
+        "id": "gr0_6d0",
+        "host": "gr0_6",
+        "edge": 2,
+        "t": 0.5,
+        "width": 2.0
+       },
+       {
+        "id": "gr34_0d0",
+        "host": "gr34_0",
+        "edge": 0,
+        "t": 0.25,
+        "width": 2.4
+       },
+       {
+        "id": "gr34_0d1",
+        "host": "gr34_0",
+        "edge": 0,
+        "t": 0.75,
+        "width": 2.4
+       },
+       {
+        "id": "gr34_1d0",
+        "host": "gr34_1",
+        "edge": 0,
+        "t": 0.5,
+        "width": 2.0
+       },
+       {
+        "id": "gr34_2d0",
+        "host": "gr34_2",
+        "edge": 0,
+        "t": 0.5,
+        "width": 2.0
+       },
+       {
+        "id": "gr34_4d0",
+        "host": "gr34_4",
+        "edge": 0,
+        "t": 0.5,
+        "width": 2.0
+       },
+       {
+        "id": "gr34_5d0",
+        "host": "gr34_5",
+        "edge": 0,
+        "t": 0.5,
+        "width": 2.0
+       }
+      ],
+      "exits": [
+       {
+        "id": "xw",
+        "name": "West entrance",
+        "edge": 3,
+        "t": 0.5,
+        "width": 4.0,
+        "open": true,
+        "main": true
+       },
+       {
+        "id": "xe",
+        "name": "East entrance",
+        "edge": 1,
+        "t": 0.5,
+        "width": 3.0,
+        "open": true,
+        "main": true
+       },
+       {
+        "id": "xn",
+        "name": "North emergency exit",
+        "edge": 0,
+        "t": 0.4375,
+        "width": 1.6,
+        "open": true,
+        "main": false
+       },
+       {
+        "id": "xs",
+        "name": "South emergency exit",
+        "edge": 2,
+        "t": 0.5,
+        "width": 1.6,
+        "open": true,
+        "main": false
+       }
+      ]
+     },
+     {
+      "id": "upper",
+      "name": "Upper floor",
+      "height": 5.0,
+      "draw": 1.0,
+      "outline": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        96.0,
+        0.0
+       ],
+       [
+        96.0,
+        48.0
+       ],
+       [
+        0.0,
+        48.0
+       ]
+      ],
+      "rooms": [
+       {
+        "id": "ur0_0",
+        "name": "Sportswear",
+        "kind": "shop",
+        "points": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          26.0,
+          0.0
+         ],
+         [
+          26.0,
+          14.0
+         ],
+         [
+          0.0,
+          14.0
+         ]
+        ],
+        "draw": 1.0,
+        "fixed": null
+       },
+       {
+        "id": "ur0_1",
+        "name": "Kids' clothes",
+        "kind": "shop",
+        "points": [
+         [
+          26.0,
+          0.0
+         ],
+         [
+          40.0,
+          0.0
+         ],
+         [
+          40.0,
+          14.0
+         ],
+         [
+          26.0,
+          14.0
+         ]
+        ],
+        "draw": 1.0,
+        "fixed": null
+       },
+       {
+        "id": "ur0_2",
+        "name": "Jeweller",
+        "kind": "shop",
+        "points": [
+         [
+          40.0,
+          0.0
+         ],
+         [
+          50.0,
+          0.0
+         ],
+         [
+          50.0,
+          14.0
+         ],
+         [
+          40.0,
+          14.0
+         ]
+        ],
+        "draw": 1.0,
+        "fixed": null
+       },
+       {
+        "id": "ur0_3",
+        "name": "Home & Living",
+        "kind": "shop",
+        "points": [
+         [
+          50.0,
+          0.0
+         ],
+         [
+          76.0,
+          0.0
+         ],
+         [
+          76.0,
+          14.0
+         ],
+         [
+          50.0,
+          14.0
+         ]
+        ],
+        "draw": 1.0,
+        "fixed": null
+       },
+       {
+        "id": "ur0_4",
+        "name": "Hairdresser",
+        "kind": "shop",
+        "points": [
+         [
+          76.0,
+          0.0
+         ],
+         [
+          96.0,
+          0.0
+         ],
+         [
+          96.0,
+          14.0
+         ],
+         [
+          76.0,
+          14.0
+         ]
+        ],
+        "draw": 1.0,
+        "fixed": null
+       },
+       {
+        "id": "ur34_0",
+        "name": "Food hall",
+        "kind": "food",
+        "points": [
+         [
+          0.0,
+          34.0
+         ],
+         [
+          30.0,
+          34.0
+         ],
+         [
+          30.0,
+          48.0
+         ],
+         [
+          0.0,
+          48.0
+         ]
+        ],
+        "draw": 2.5,
+        "fixed": null
+       },
+       {
+        "id": "ur34_1",
+        "name": "Pizzeria",
+        "kind": "food",
+        "points": [
+         [
+          30.0,
+          34.0
+         ],
+         [
+          42.0,
+          34.0
+         ],
+         [
+          42.0,
+          48.0
+         ],
+         [
+          30.0,
+          48.0
+         ]
+        ],
+        "draw": 2.5,
+        "fixed": null
+       },
+       {
+        "id": "ur34_2",
+        "name": "Noodle bar",
+        "kind": "food",
+        "points": [
+         [
+          42.0,
+          34.0
+         ],
+         [
+          54.0,
+          34.0
+         ],
+         [
+          54.0,
+          48.0
+         ],
+         [
+          42.0,
+          48.0
+         ]
+        ],
+        "draw": 2.5,
+        "fixed": null
+       },
+       {
+        "id": "ur34_3",
+        "name": "Electronics",
+        "kind": "shop",
+        "points": [
+         [
+          54.0,
+          34.0
+         ],
+         [
+          80.0,
+          34.0
+         ],
+         [
+          80.0,
+          48.0
+         ],
+         [
+          54.0,
+          48.0
+         ]
+        ],
+        "draw": 1.0,
+        "fixed": null
+       },
+       {
+        "id": "ur34_4",
+        "name": "Plant room",
+        "kind": "closed",
+        "points": [
+         [
+          80.0,
+          34.0
+         ],
+         [
+          96.0,
+          34.0
+         ],
+         [
+          96.0,
+          48.0
+         ],
+         [
+          80.0,
+          48.0
+         ]
+        ],
+        "draw": 1.0,
+        "fixed": null
+       }
+      ],
+      "voids": [
+       {
+        "id": "atrium",
+        "points": [
+         [
+          44.0,
+          20.5
+         ],
+         [
+          68.0,
+          20.5
+         ],
+         [
+          68.0,
+          27.5
+         ],
+         [
+          44.0,
+          27.5
+         ]
+        ]
+       }
+      ],
+      "walls": [],
+      "doors": [
+       {
+        "id": "ur0_0d0",
+        "host": "ur0_0",
+        "edge": 2,
+        "t": 0.25,
+        "width": 2.4
+       },
+       {
+        "id": "ur0_0d1",
+        "host": "ur0_0",
+        "edge": 2,
+        "t": 0.75,
+        "width": 2.4
+       },
+       {
+        "id": "ur0_1d0",
+        "host": "ur0_1",
+        "edge": 2,
+        "t": 0.5,
+        "width": 2.0
+       },
+       {
+        "id": "ur0_2d0",
+        "host": "ur0_2",
+        "edge": 2,
+        "t": 0.5,
+        "width": 2.0
+       },
+       {
+        "id": "ur0_3d0",
+        "host": "ur0_3",
+        "edge": 2,
+        "t": 0.25,
+        "width": 2.4
+       },
+       {
+        "id": "ur0_3d1",
+        "host": "ur0_3",
+        "edge": 2,
+        "t": 0.75,
+        "width": 2.4
+       },
+       {
+        "id": "ur0_4d0",
+        "host": "ur0_4",
+        "edge": 2,
+        "t": 0.25,
+        "width": 2.4
+       },
+       {
+        "id": "ur0_4d1",
+        "host": "ur0_4",
+        "edge": 2,
+        "t": 0.75,
+        "width": 2.4
+       },
+       {
+        "id": "ur34_0d0",
+        "host": "ur34_0",
+        "edge": 0,
+        "t": 0.25,
+        "width": 2.4
+       },
+       {
+        "id": "ur34_0d1",
+        "host": "ur34_0",
+        "edge": 0,
+        "t": 0.75,
+        "width": 2.4
+       },
+       {
+        "id": "ur34_1d0",
+        "host": "ur34_1",
+        "edge": 0,
+        "t": 0.5,
+        "width": 2.0
+       },
+       {
+        "id": "ur34_2d0",
+        "host": "ur34_2",
+        "edge": 0,
+        "t": 0.5,
+        "width": 2.0
+       },
+       {
+        "id": "ur34_3d0",
+        "host": "ur34_3",
+        "edge": 0,
+        "t": 0.25,
+        "width": 2.4
+       },
+       {
+        "id": "ur34_3d1",
+        "host": "ur34_3",
+        "edge": 0,
+        "t": 0.75,
+        "width": 2.4
+       }
+      ],
+      "exits": []
+     }
+    ],
+    "links": [
+     {
+      "id": "s1",
+      "name": "East stair",
+      "kind": "stair",
+      "shape": "turning",
+      "state": "open",
+      "width": 1.8,
+      "x": 84.0,
+      "y": 24.0,
+      "rot": 90,
+      "lower": "ground"
+     },
+     {
+      "id": "s2",
+      "name": "West stair",
+      "kind": "stair",
+      "shape": "straight",
+      "state": "open",
+      "width": 2.0,
+      "x": 14.0,
+      "y": 24.0,
+      "rot": 90,
+      "lower": "ground"
+     },
+     {
+      "id": "m1",
+      "name": "Escalator down",
+      "kind": "escalator",
+      "shape": "straight",
+      "state": "down",
+      "width": 1.0,
+      "x": 34.0,
+      "y": 22.6,
+      "rot": 90,
+      "lower": "ground"
+     },
+     {
+      "id": "m2",
+      "name": "Escalator up",
+      "kind": "escalator",
+      "shape": "straight",
+      "state": "up",
+      "width": 1.0,
+      "x": 34.0,
+      "y": 25.4,
+      "rot": 270,
+      "lower": "ground"
+     }
+    ]
+   }
+  ],
+  "people": {
+   "mode": "predicted",
+   "count": 900,
+   "corridor": 0.25,
+   "opens": 10.0,
+   "closes": 21.0,
+   "visitors": 6000,
+   "stay_min": 55.0,
+   "spread": 0.25,
+   "moment": "busiest",
+   "hour": 17.5,
+   "regulars": 0.4,
+   "react_s": 45.0,
+   "react_spread": "typical"
+  },
+  "rules": {
+   "door_min": 0.9,
+   "exit_min": 1.2,
+   "stair_min": 1.2
+  },
+  "runs": 20,
+  "seed": 1
+ }
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClowdSafe</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header id="top">
+  <img src="/icon.svg" alt="" width="30" height="30">
+  <strong class="brand">ClowdSafe</strong>
+  <button id="open">Buildings</button>
+  <input id="name" aria-label="Name of the building" maxlength="60" spellcheck="false">
+  <span id="saving" role="status"></span>
+  <nav id="modes" aria-label="Steps">
+    <button data-mode="plan">Building</button>
+    <button data-mode="people">People</button>
+    <button data-mode="results">Results</button>
+  </nav>
+  <div id="versions"></div>
+  <button id="undo" title="Undo (Ctrl+Z)" aria-label="Undo">↶</button>
+  <button id="redo" title="Redo (Ctrl+Y)" aria-label="Redo">↷</button>
+  <button id="run" class="primary">Run…</button>
+</header>
+<main>
+  <div id="side">
+    <div id="tools" role="toolbar" aria-label="Drawing tools"></div>
+    <div id="legend" hidden></div>
+    <div id="floors" role="group" aria-label="Floors"></div>
+  </div>
+  <div id="stage">
+    <div id="sheets">
+    <div class="sheet"><canvas id="plan" tabindex="0" aria-label="Plan of the floor"></canvas><p id="caption" class="caption"></p></div>
+    <div class="sheet second"><canvas id="plan2" aria-label="Plan of the second version"></canvas><p id="caption2" class="caption"></p></div>
+    </div>
+    <p id="hint"></p>
+    <div id="playbar" class="playbar" hidden></div>
+  </div>
+  <aside id="panel" aria-label="Details"></aside>
+</main>
+<dialog id="run-dialog" aria-label="Run the evacuation"></dialog>
+<dialog id="buildings-dialog" aria-label="Buildings"></dialog>
+<div id="note" class="note" role="alert"></div>
+<script type="module" src="/js/app.js"></script>
+</body>
+</html>

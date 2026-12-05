@@ -1,0 +1,130 @@
+{
+  "probe": "p1_scale",
+  "versions": {
+    "jupedsim": "1.4.2",
+    "python": "3.12.3"
+  },
+  "walkable_m2": 7207,
+  "rows": [
+    {
+      "model": "collision_free_speed",
+      "agents": 500,
+      "dt_s": 0.01,
+      "simulated_s": 20,
+      "wall_s": 7.91,
+      "wall_per_sim_s": 0.396,
+      "us_per_agent_step": 7.91,
+      "agents_left": 213
+    },
+    {
+      "model": "collision_free_speed",
+      "agents": 2000,
+      "dt_s": 0.01,
+      "simulated_s": 20,
+      "wall_s": 51.93,
+      "wall_per_sim_s": 2.596,
+      "us_per_agent_step": 12.98,
+      "agents_left": 1455
+    },
+    {
+      "model": "collision_free_speed",
+      "agents": 5000,
+      "dt_s": 0.01,
+      "simulated_s": 5,
+      "wall_s": 48.43,
+      "wall_per_sim_s": 9.686,
+      "us_per_agent_step": 19.37,
+      "agents_left": 4876
+    },
+    {
+      "model": "collision_free_speed",
+      "agents": 10000,
+      "dt_s": 0.01,
+      "simulated_s": 5,
+      "wall_s": 133.2,
+      "wall_per_sim_s": 26.641,
+      "us_per_agent_step": 26.64,
+      "agents_left": 9842
+    },
+    {
+      "model": "anticipation_velocity",
+      "agents": 500,
+      "dt_s": 0.01,
+      "simulated_s": 20,
+      "wall_s": 8.57,
+      "wall_per_sim_s": 0.428,
+      "us_per_agent_step": 8.57,
+      "agents_left": 248
+    },
+    {
+      "model": "anticipation_velocity",
+      "agents": 2000,
+      "dt_s": 0.01,
+      "simulated_s": 20,
+      "wall_s": 49.46,
+      "wall_per_sim_s": 2.473,
+      "us_per_agent_step": 12.37,
+      "agents_left": 1603
+    },
+    {
+      "model": "anticipation_velocity",
+      "agents": 5000,
+      "dt_s": 0.01,
+      "simulated_s": 5,
+      "wall_s": 34.3,
+      "wall_per_sim_s": 6.86,
+      "us_per_agent_step": 13.72,
+      "agents_left": 4906
+    },
+    {
+      "model": "anticipation_velocity",
+      "agents": 10000,
+      "dt_s": 0.01,
+      "simulated_s": 5,
+      "wall_s": 158.82,
+      "wall_per_sim_s": 31.764,
+      "us_per_agent_step": 31.76,
+      "agents_left": 9882
+    },
+    {
+      "model": "warp_driver",
+      "agents": 500,
+      "dt_s": 0.01,
+      "simulated_s": 20,
+      "wall_s": 19.66,
+      "wall_per_sim_s": 0.983,
+      "us_per_agent_step": 19.66,
+      "agents_left": 203
+    },
+    {
+      "model": "warp_driver",
+      "agents": 2000,
+      "dt_s": 0.01,
+      "simulated_s": 20,
+      "wall_s": 194.92,
+      "wall_per_sim_s": 9.746,
+      "us_per_agent_step": 48.73,
+      "agents_left": 1028
+    },
+    {
+      "model": "collision_free_speed",
+      "agents": 5000,
+      "dt_s": 0.05,
+      "simulated_s": 5,
+      "wall_s": 8.5,
+      "wall_per_sim_s": 1.7,
+      "us_per_agent_step": 17.0,
+      "agents_left": 4882
+    },
+    {
+      "model": "collision_free_speed",
+      "agents": 10000,
+      "dt_s": 0.05,
+      "simulated_s": 5,
+      "wall_s": 26.14,
+      "wall_per_sim_s": 5.227,
+      "us_per_agent_step": 26.14,
+      "agents_left": 9860
+    }
+  ]
+}

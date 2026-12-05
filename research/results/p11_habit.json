@@ -1,0 +1,55 @@
+{
+  "probe": "p11_habit",
+  "versions": {
+    "jupedsim": "1.4.2",
+    "python": "3.12.3"
+  },
+  "witness_front_door_pct": 51.1,
+  "witness_between_bars_to_front_pct": 62.5,
+  "mismatch_if_perfect": 0.079,
+  "draws": 200,
+  "rows": [
+    {
+      "rule": "nearest",
+      "see_m": null,
+      "front_door_pct": 18.3,
+      "row_mismatch": 0.505,
+      "between_bars_to_front_pct": 0
+    },
+    {
+      "rule": "known",
+      "see_m": null,
+      "front_door_pct": 63.6,
+      "row_mismatch": 0.287,
+      "between_bars_to_front_pct": 49
+    },
+    {
+      "rule": "known_or_near",
+      "see_m": 5,
+      "front_door_pct": 61.1,
+      "row_mismatch": 0.26,
+      "between_bars_to_front_pct": 48
+    },
+    {
+      "rule": "known_or_near",
+      "see_m": 10,
+      "front_door_pct": 41.9,
+      "row_mismatch": 0.324,
+      "between_bars_to_front_pct": 4
+    },
+    {
+      "rule": "known_or_near",
+      "see_m": 15,
+      "front_door_pct": 19.4,
+      "row_mismatch": 0.494,
+      "between_bars_to_front_pct": 0
+    },
+    {
+      "rule": "front_only",
+      "see_m": null,
+      "front_door_pct": 100.0,
+      "row_mismatch": 0.489,
+      "between_bars_to_front_pct": 100
+    }
+  ]
+}

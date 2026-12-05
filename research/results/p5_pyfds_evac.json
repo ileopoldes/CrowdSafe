@@ -1,0 +1,139 @@
+{
+  "probe": "p5_pyfds_evac",
+  "versions": {
+    "jupedsim": "1.4.2",
+    "python": "3.12.3"
+  },
+  "t_junction": {
+    "clear_mean_s": 51.9,
+    "smoke_mean_s": 63.4,
+    "clear": [
+      {
+        "seed": 1,
+        "evacuated": 100,
+        "of": 100,
+        "end_s": 53.53
+      },
+      {
+        "seed": 2,
+        "evacuated": 100,
+        "of": 100,
+        "end_s": 53.02
+      },
+      {
+        "seed": 3,
+        "evacuated": 100,
+        "of": 100,
+        "end_s": 50.5
+      },
+      {
+        "seed": 4,
+        "evacuated": 100,
+        "of": 100,
+        "end_s": 50.91
+      },
+      {
+        "seed": 5,
+        "evacuated": 100,
+        "of": 100,
+        "end_s": 51.74
+      }
+    ],
+    "smoke": [
+      {
+        "seed": 1,
+        "evacuated": 100,
+        "of": 100,
+        "end_s": 59.13
+      },
+      {
+        "seed": 2,
+        "evacuated": 100,
+        "of": 100,
+        "end_s": 66.04
+      },
+      {
+        "seed": 3,
+        "evacuated": 100,
+        "of": 100,
+        "end_s": 60.37
+      },
+      {
+        "seed": 4,
+        "evacuated": 100,
+        "of": 100,
+        "end_s": 61.93
+      },
+      {
+        "seed": 5,
+        "evacuated": 100,
+        "of": 100,
+        "end_s": 69.28
+      }
+    ]
+  },
+  "station_clear_air": {
+    "front_door_share_pct": 33.7,
+    "witness_front_door_share_pct": 51.1,
+    "row_mismatch_0_to_1": 0.422,
+    "row_mismatch_if_perfect": 0.079,
+    "runs": [
+      {
+        "seed": 1,
+        "evacuated": 331,
+        "of": 333,
+        "end_s": 600.0
+      },
+      {
+        "seed": 2,
+        "evacuated": 333,
+        "of": 333,
+        "end_s": 105.98
+      },
+      {
+        "seed": 3,
+        "evacuated": 332,
+        "of": 333,
+        "end_s": 600.0
+      },
+      {
+        "seed": 4,
+        "evacuated": 333,
+        "of": 333,
+        "end_s": 76.92
+      }
+    ],
+    "report": [
+      "area at ignition                    n       front  bar_door     stage   kitchen",
+      "                                       obs / Fahyobs / Fahyobs / Fahyobs / Fahy",
+      "------------------------------------------------------------------------------------",
+      "Stage                              16   44%/0%     0%/0%    44%/100%  12%/0%   ",
+      "Near stage door                    68   10%/21%    0%/0%    90%/71%    0%/7%   ",
+      "Near stage or on dance floor      300   20%/57%    0%/14%   79%/25%    1%/4%   ",
+      "Back wall platform                 59    8%/38%    0%/50%   92%/0%     0%/12%  ",
+      "Sunroom                            62   58%/57%    0%/14%   42%/29%    0%/0%   ",
+      "Behind dance floor                296   61%/71%    3%/27%   20%/0%    16%/2%   ",
+      "Back hallway                       56    2%/33%    0%/33%    0%/0%    98%/33%  ",
+      "Between bars                      116    0%/62%    0%/38%    0%/0%   100%/0%   ",
+      "Rear bar / dart room              112    0%/17%    0%/42%    0%/0%   100%/42%  ",
+      "Entryway                           68   93%/100%   0%/0%     7%/0%     0%/0%   ",
+      "Main bar                          148   49%/25%   51%/75%    0%/0%     0%/0%   ",
+      "Center stage-side                  28   57%/67%    0%/17%   11%/0%    32%/17%  ",
+      "------------------------------------------------------------------------------------",
+      "agents reaching a door: 1329   never reached one: 3",
+      "T1' front-door share: 33.7%   (Fahy: 52.9% of door users, and >= 53% of all survivors tried it)",
+      "largest per-row deviation: 100%",
+      "",
+      "registered statistics, 4 run(s) pooled",
+      "T1  front share of door users, placed rows: 33.7%   Fahy 51.1% (117/229)",
+      "    signed bias (model - Fahy): -17.4 points",
+      "    T1' with the unplaceable rows (not a gate): Fahy 52.9%",
+      "W   door-user-weighted TVD over 8 rows: 0.422",
+      "    noise floor, Fahy against itself, one multinomial per scored row (20000 draws): median 0.079, p95 0.109",
+      "censored: 3 of 1332 placed agents still on the grid at the horizon, excluded from T1 and W",
+      "per-run spread, min / median / max:",
+      "    T1 33.1% / 33.6% / 34.4%",
+      "    W  0.395 / 0.428 / 0.440"
+    ]
+  }
+}

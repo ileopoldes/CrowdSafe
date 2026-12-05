@@ -1,0 +1,210 @@
+{
+  "probe": "p2_door",
+  "versions": {
+    "jupedsim": "1.4.2",
+    "python": "3.12.3"
+  },
+  "agents": 150,
+  "rows": [
+    {
+      "model": "collision_free_speed",
+      "radius_m": 0.2,
+      "dt_s": 0.01,
+      "door_m": 0.8,
+      "jammed_runs": 7,
+      "runs": 10,
+      "specific_flow_per_m_s": 0.9,
+      "max_5s_density_per_m2": 5.64
+    },
+    {
+      "model": "collision_free_speed",
+      "radius_m": 0.2,
+      "dt_s": 0.01,
+      "door_m": 1.0,
+      "jammed_runs": 1,
+      "runs": 10,
+      "specific_flow_per_m_s": 0.99,
+      "max_5s_density_per_m2": 5.5
+    },
+    {
+      "model": "collision_free_speed",
+      "radius_m": 0.2,
+      "dt_s": 0.01,
+      "door_m": 1.2,
+      "jammed_runs": 0,
+      "runs": 10,
+      "specific_flow_per_m_s": 1.08,
+      "max_5s_density_per_m2": 4.4
+    },
+    {
+      "model": "collision_free_speed",
+      "radius_m": 0.2,
+      "dt_s": 0.01,
+      "door_m": 1.6,
+      "jammed_runs": 0,
+      "runs": 10,
+      "specific_flow_per_m_s": 1.1,
+      "max_5s_density_per_m2": 4.09
+    },
+    {
+      "model": "collision_free_speed",
+      "radius_m": 0.2,
+      "dt_s": 0.01,
+      "door_m": 2.4,
+      "jammed_runs": 0,
+      "runs": 10,
+      "specific_flow_per_m_s": 1.08,
+      "max_5s_density_per_m2": 3.2
+    },
+    {
+      "model": "collision_free_speed",
+      "radius_m": 0.15,
+      "dt_s": 0.01,
+      "door_m": 0.8,
+      "jammed_runs": 0,
+      "runs": 10,
+      "specific_flow_per_m_s": 1.55,
+      "max_5s_density_per_m2": 7.77
+    },
+    {
+      "model": "collision_free_speed",
+      "radius_m": 0.15,
+      "dt_s": 0.01,
+      "door_m": 1.0,
+      "jammed_runs": 0,
+      "runs": 10,
+      "specific_flow_per_m_s": 1.63,
+      "max_5s_density_per_m2": 7.28
+    },
+    {
+      "model": "collision_free_speed",
+      "radius_m": 0.15,
+      "dt_s": 0.01,
+      "door_m": 1.2,
+      "jammed_runs": 0,
+      "runs": 10,
+      "specific_flow_per_m_s": 1.61,
+      "max_5s_density_per_m2": 6.97
+    },
+    {
+      "model": "collision_free_speed",
+      "radius_m": 0.15,
+      "dt_s": 0.01,
+      "door_m": 1.6,
+      "jammed_runs": 0,
+      "runs": 10,
+      "specific_flow_per_m_s": 1.61,
+      "max_5s_density_per_m2": 5.92
+    },
+    {
+      "model": "collision_free_speed",
+      "radius_m": 0.15,
+      "dt_s": 0.01,
+      "door_m": 2.4,
+      "jammed_runs": 0,
+      "runs": 10,
+      "specific_flow_per_m_s": 1.55,
+      "max_5s_density_per_m2": 4.81
+    },
+    {
+      "model": "collision_free_speed",
+      "radius_m": 0.2,
+      "dt_s": 0.05,
+      "door_m": 0.8,
+      "jammed_runs": 3,
+      "runs": 10,
+      "specific_flow_per_m_s": 0.87,
+      "max_5s_density_per_m2": 5.93
+    },
+    {
+      "model": "collision_free_speed",
+      "radius_m": 0.2,
+      "dt_s": 0.05,
+      "door_m": 1.0,
+      "jammed_runs": 0,
+      "runs": 10,
+      "specific_flow_per_m_s": 0.95,
+      "max_5s_density_per_m2": 5.18
+    },
+    {
+      "model": "collision_free_speed",
+      "radius_m": 0.2,
+      "dt_s": 0.05,
+      "door_m": 1.2,
+      "jammed_runs": 0,
+      "runs": 10,
+      "specific_flow_per_m_s": 1.01,
+      "max_5s_density_per_m2": 4.69
+    },
+    {
+      "model": "collision_free_speed",
+      "radius_m": 0.2,
+      "dt_s": 0.05,
+      "door_m": 1.6,
+      "jammed_runs": 0,
+      "runs": 10,
+      "specific_flow_per_m_s": 1.05,
+      "max_5s_density_per_m2": 4.1
+    },
+    {
+      "model": "collision_free_speed",
+      "radius_m": 0.2,
+      "dt_s": 0.05,
+      "door_m": 2.4,
+      "jammed_runs": 0,
+      "runs": 10,
+      "specific_flow_per_m_s": 1.03,
+      "max_5s_density_per_m2": 3.27
+    },
+    {
+      "model": "anticipation_velocity",
+      "radius_m": 0.2,
+      "dt_s": 0.01,
+      "door_m": 0.8,
+      "jammed_runs": 10,
+      "runs": 10,
+      "specific_flow_per_m_s": null,
+      "max_5s_density_per_m2": 5.5
+    },
+    {
+      "model": "anticipation_velocity",
+      "radius_m": 0.2,
+      "dt_s": 0.01,
+      "door_m": 1.0,
+      "jammed_runs": 10,
+      "runs": 10,
+      "specific_flow_per_m_s": null,
+      "max_5s_density_per_m2": 5.0
+    },
+    {
+      "model": "anticipation_velocity",
+      "radius_m": 0.2,
+      "dt_s": 0.01,
+      "door_m": 1.2,
+      "jammed_runs": 10,
+      "runs": 10,
+      "specific_flow_per_m_s": null,
+      "max_5s_density_per_m2": 5.0
+    },
+    {
+      "model": "anticipation_velocity",
+      "radius_m": 0.2,
+      "dt_s": 0.01,
+      "door_m": 1.6,
+      "jammed_runs": 3,
+      "runs": 10,
+      "specific_flow_per_m_s": 0.64,
+      "max_5s_density_per_m2": 5.69
+    },
+    {
+      "model": "anticipation_velocity",
+      "radius_m": 0.2,
+      "dt_s": 0.01,
+      "door_m": 2.4,
+      "jammed_runs": 0,
+      "runs": 10,
+      "specific_flow_per_m_s": 0.78,
+      "max_5s_density_per_m2": 3.27
+    }
+  ]
+}

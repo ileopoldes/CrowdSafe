@@ -1,0 +1,97 @@
+{
+  "probe": "p8_unfreeze",
+  "versions": {
+    "jupedsim": "1.4.2",
+    "python": "3.12.3"
+  },
+  "rows": [
+    {
+      "radius_m": 0.17,
+      "door_m": 0.8,
+      "runs": 20,
+      "frozen_without": 2,
+      "frozen_with": 0,
+      "flow_without": 1.129,
+      "flow_with": 1.128,
+      "runs_compared_for_flow": 18,
+      "mean_times_used_per_run": 0.15
+    },
+    {
+      "radius_m": 0.17,
+      "door_m": 0.9,
+      "runs": 20,
+      "frozen_without": 1,
+      "frozen_with": 0,
+      "flow_without": 1.207,
+      "flow_with": 1.211,
+      "runs_compared_for_flow": 19,
+      "mean_times_used_per_run": 0.1
+    },
+    {
+      "radius_m": 0.17,
+      "door_m": 1.0,
+      "runs": 20,
+      "frozen_without": 0,
+      "frozen_with": 0,
+      "flow_without": 1.261,
+      "flow_with": 1.261,
+      "runs_compared_for_flow": 20,
+      "mean_times_used_per_run": 0.0
+    },
+    {
+      "radius_m": 0.17,
+      "door_m": 1.2,
+      "runs": 20,
+      "frozen_without": 0,
+      "frozen_with": 0,
+      "flow_without": 1.299,
+      "flow_with": 1.299,
+      "runs_compared_for_flow": 20,
+      "mean_times_used_per_run": 0.0
+    },
+    {
+      "radius_m": 0.2,
+      "door_m": 0.8,
+      "runs": 20,
+      "frozen_without": 10,
+      "frozen_with": 0,
+      "flow_without": 0.859,
+      "flow_with": 0.906,
+      "runs_compared_for_flow": 10,
+      "mean_times_used_per_run": 1.8
+    },
+    {
+      "radius_m": 0.2,
+      "door_m": 0.9,
+      "runs": 20,
+      "frozen_without": 9,
+      "frozen_with": 0,
+      "flow_without": 0.908,
+      "flow_with": 0.908,
+      "runs_compared_for_flow": 11,
+      "mean_times_used_per_run": 0.55
+    },
+    {
+      "radius_m": 0.2,
+      "door_m": 1.0,
+      "runs": 20,
+      "frozen_without": 1,
+      "frozen_with": 0,
+      "flow_without": 0.95,
+      "flow_with": 0.953,
+      "runs_compared_for_flow": 19,
+      "mean_times_used_per_run": 0.1
+    },
+    {
+      "radius_m": 0.2,
+      "door_m": 1.2,
+      "runs": 20,
+      "frozen_without": 0,
+      "frozen_with": 0,
+      "flow_without": 1.005,
+      "flow_with": 1.005,
+      "runs_compared_for_flow": 20,
+      "mean_times_used_per_run": 0.0
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "probe": "p3_floors",
+  "versions": {
+    "jupedsim": "1.4.2",
+    "python": "3.12.3"
+  },
+  "stair_capacity_per_s": 1.27,
+  "stair_speed_factor": 0.55,
+  "people_per_floor": 200,
+  "rows": [
+    {
+      "treatment": "door_is_exit",
+      "runs": 5,
+      "runs_with_people_stuck": 0,
+      "upper_floor_clear_s": 66.8,
+      "building_empty_s": null,
+      "per_seed": [
+        {
+          "upper_clear_s": 67.5,
+          "all_out_s": null,
+          "stuck": 0
+        },
+        {
+          "upper_clear_s": 67.0,
+          "all_out_s": null,
+          "stuck": 0
+        },
+        {
+          "upper_clear_s": 66.5,
+          "all_out_s": null,
+          "stuck": 0
+        },
+        {
+          "upper_clear_s": 66.0,
+          "all_out_s": null,
+          "stuck": 0
+        },
+        {
+          "upper_clear_s": 67.0,
+          "all_out_s": null,
+          "stuck": 0
+        }
+      ]
+    },
+    {
+      "treatment": "unfolded",
+      "runs": 5,
+      "runs_with_people_stuck": 0,
+      "upper_floor_clear_s": 147.2,
+      "building_empty_s": 214.3,
+      "per_seed": [
+        {
+          "upper_clear_s": 144.6,
+          "all_out_s": 212.4,
+          "stuck": 0
+        },
+        {
+          "upper_clear_s": 152.20000000000002,
+          "all_out_s": 219.70000000000002,
+          "stuck": 0
+        },
+        {
+          "upper_clear_s": 143.5,
+          "all_out_s": 211.5,
+          "stuck": 0
+        },
+        {
+          "upper_clear_s": 144.5,
+          "all_out_s": 213.4,
+          "stuck": 0
+        },
+        {
+          "upper_clear_s": 151.4,
+          "all_out_s": 214.6,
+          "stuck": 0
+        }
+      ]
+    },
+    {
+      "treatment": "linked",
+      "runs": 5,
+      "runs_with_people_stuck": 0,
+      "upper_floor_clear_s": 119.8,
+      "building_empty_s": 181.3,
+      "per_seed": [
+        {
+          "upper_clear_s": 118.9,
+          "all_out_s": 176.6,
+          "stuck": 0
+        },
+        {
+          "upper_clear_s": 123.4,
+          "all_out_s": 184.1,
+          "stuck": 0
+        },
+        {
+          "upper_clear_s": 118.2,
+          "all_out_s": 180.3,
+          "stuck": 0
+        },
+        {
+          "upper_clear_s": 118.2,
+          "all_out_s": 180.20000000000002,
+          "stuck": 0
+        },
+        {
+          "upper_clear_s": 120.5,
+          "all_out_s": 185.4,
+          "stuck": 0
+        }
+      ]
+    },
+    {
+      "treatment": "linked_capped",
+      "runs": 5,
+      "runs_with_people_stuck": 0,
+      "upper_floor_clear_s": 144.8,
+      "building_empty_s": 206.7,
+      "per_seed": [
+        {
+          "upper_clear_s": 144.0,
+          "all_out_s": 205.1,
+          "stuck": 0
+        },
+        {
+          "upper_clear_s": 150.0,
+          "all_out_s": 213.20000000000002,
+          "stuck": 0
+        },
+        {
+          "upper_clear_s": 142.9,
+          "all_out_s": 205.9,
+          "stuck": 0
+        },
+        {
+          "upper_clear_s": 143.0,
+          "all_out_s": 204.1,
+          "stuck": 0
+        },
+        {
+          "upper_clear_s": 144.1,
+          "all_out_s": 205.1,
+          "stuck": 0
+        }
+      ]
+    }
+  ]
+}
